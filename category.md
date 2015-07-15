@@ -4,4 +4,6 @@ Default value : **uncategorized**
 
 ```category="uncategorized"``` display category Uncategorized
 
-```author="uncategorized, featured, news"``` display multiple categories
+```category="uncategorized, featured, news"``` display multiple categories
+
+```category=""``` do not display posts based on any category
