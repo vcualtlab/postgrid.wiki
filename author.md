@@ -1,9 +1,9 @@
 #Author
 
 ##Default value
-true
+**true**
 
 ###Usage
-true = display Author
+**true** = display Author
 
-false = do not display Author
+**false** = do not display Author
