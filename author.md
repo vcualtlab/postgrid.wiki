@@ -1,7 +1,4 @@
-#Author
-
-##Default value
-**true**
+Default value : **true**
 
 ###Usage
 **true** = display Author
