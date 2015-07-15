@@ -1,6 +1,7 @@
 Default value : **true**
 
 ###Usage
-**true** = display Author
 
-**false** = do not display Author
+```author="true"``` display Author
+
+```author="false"``` do not display Author
